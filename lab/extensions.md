@@ -4,6 +4,8 @@ Choose some extensions. Note that some extension may depend on other ones
 (e.g. to allow more than 6 arguments using tuples, you need to implement tuples),
 but these dependencies are not common.
 
+Provide plenty of tests for each extension you implement.
+
 ## Move biasing (3p)
 
 - Implement move biasing as described in EoC Chapter 4.7 (1p)
@@ -92,6 +94,7 @@ Implement closure optimisation as described in lecture 8 (EoC 9.10), both parts:
 ## Optimisations
 
 Note: tail call elimination is described in the functions section.
+
 ### SSA (preparatory step)
 
 Many transformations are easier on the SSA form.
@@ -123,6 +126,14 @@ Add flags to turn them on/off:
 
 - `--fpropagate / --fno-propagate`
 - `--fcfold / --fno-cfold`
+
+Levels:
+
+- simple propagation 1p
+- across phi 2p
+- interprocedural 3-4p
+
+Higherb levels need convincing tests.
 
 ### LCSE/GCSE (1-2p)
 
